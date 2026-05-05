@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>OnlyFanz</title>
+
+<style>
+body{
+    margin:0;
+    background:#0e0e0e;
+    font-family:Arial, sans-serif;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    flex-direction:column;
+}
+
+.box{
+    text-align:center;
+    background:#1c1c1c;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 0 30px rgba(0,0,0,0.8);
+}
+
+.logo{
+    font-size:32px;
+    font-weight:bold;
+    margin-bottom:10px;
+}
+
+button{
+    margin-top:20px;
+    padding:15px 40px;
+    font-size:18px;
+    background:#00aff0;
+    color:white;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#33c3ff;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+    <div class="logo">OnlyFanz 🔵</div>
+    <p>Debes confirmar que eres mayor de 18 años.</p>
+    <button onclick="boom()">Entrar</button>
+</div>
+
+<video id="video" style="display:none; width:100%; height:100%; object-fit:cover;">
+<source src="jumpscare.mp4" type="video/mp4">
+</video>
+
+<script>
+function boom(){
+    document.querySelector(".box").style.display = "none";
+    let v = document.getElementById("video");
+    v.style.display = "block";
+    v.volume = 1.0;
+    v.play();
+}
+</script>
+
+</body>
+</html>
